@@ -1,0 +1,354 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fa;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+.cabecalho {
+  background-color: #143b72;
+  padding: 18px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo img{
+  width: 80px;
+  height: auto;
+  display: inline;
+}
+
+.logo {
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.logo strong {
+  font-size: 1.4rem;
+}
+
+.logo span {
+  color: #f28c28;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+nav a {
+  color: white;
+  font-size: 0.9rem;
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 70px 20px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(rgba(20,59,114,0.88), rgba(20,59,114,0.92)),
+    url("imagens/fundo-pintura.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero article {
+  max-width: 650px;
+}
+
+.hero span,
+.subtitulo {
+  display: inline-block;
+  color: #f28c28;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  margin-bottom: 28px;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #f28c28;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  margin: 6px 6px 6px 0;
+}
+
+.botao-transparente {
+  background-color: transparent;
+  border: 1px solid white;
+}
+
+.informacoes {
+  display: grid;
+  gap: 12px;
+  padding: 20px;
+  background-color: #143b72;
+}
+
+
+.informacoes article {
+  background-color: #1e4e96;
+  color: white;
+  padding: 18px;
+  border-left: 4px solid #f28c28;
+}
+.informacoes strong {
+  display: block;
+  font-size: 1.05rem;
+}
+
+.informacoes p {
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.secao {
+  padding: 60px 20px;
+}
+
+.secao h2 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.cards {
+  display: grid;
+  gap: 20px;
+}
+
+.cards article {
+  background-color: white;
+  padding: 28px;
+  border-radius: 14px;
+  border-top: 4px solid #f28c28;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+
+.cards span {
+  color: #f28c28;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.cards h3 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.chamada {
+  padding: 50px 20px;
+  background-color: #143b72;
+  color: white;
+}
+
+
+.chamada h2 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.portfolio {
+  background-color: #ffffff;
+}
+
+.galeria {
+  display: grid;
+  gap: 20px;
+}
+
+.galeria article {
+  background-color: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.galeria img {
+  height: 260px;
+  object-fit: cover;
+}
+
+.galeria strong {
+  display: block;
+  color: #f28c28;
+   font-size: 1.2rem;
+  font-weight: 700;
+  margin: 15px 18px 8px;
+}
+
+.galeria p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: #374151;
+  min-height: 90px;
+  padding: 0 18px 18px;
+}
+
+.sobre {
+  display: grid;
+  gap: 50px;
+}
+
+.sobre img {
+  height: 450px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 10px;
+ }
+
+.sobre p {
+  margin-bottom: 16px;
+}
+
+.diferenciais {
+  background-color: #e5e7eb;
+}
+
+.contato {
+  padding: 90px 20px;
+  background: #143b72;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+}
+
+.contato h2{
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.contato p {
+  margin-bottom: 25px;
+}
+
+footer {
+  background-color: #143b72;
+  color: white;
+  text-align: center;
+  padding: 22px;
+  font-size: 0.9rem;
+}
+
+.whatsapp-fixo {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  background-color: rgba(37, 211, 102, 0.80);
+  color: white;
+  padding: 13px 16px;
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  transition: 0.3s;
+}
+
+.whatsapp-fixo:hover{
+  transform: scale(1.05);
+}
+
+@media (min-width: 768px) {
+  .cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 60px;
+  }
+
+  .logo {
+    margin-bottom: 0;
+    text-align: left;
+  }
+
+  .hero {
+    padding: 100px 60px;
+  }
+
+  .hero h1 {
+    font-size: 4rem;
+  }
+
+  .informacoes {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 28px 60px;
+  }
+
+  .secao {
+    padding: 80px 60px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .chamada {
+    padding: 70px 60px;
+  }
+
+  .chamada article {
+    max-width: 850px;
+  }
+
+  .galeria {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .sobre {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1150px;
+    margin: auto;
+  }
+
+  .contato article {
+    max-width: 700px;
+    margin: auto;
+  }
+}
